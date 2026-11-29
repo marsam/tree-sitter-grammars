@@ -113,7 +113,7 @@ in {
 | tree-sitter-bicep | [1.1.0](https://github.com/tree-sitter-grammars/tree-sitter-bicep/tree/v1.1.0) |
 | tree-sitter-bio | [2024-09-18](https://github.com/cryptocode/tree-sitter-bio/tree/f056eb58b25ae484ba1be7c41d3e257721d2dd63) |
 | tree-sitter-bison | [1.0.0](https://gitlab.com/btuin2/tree-sitter-bison//tree/1.0.0) |
-| tree-sitter-bitbake | [2024-04-27](https://github.com/tree-sitter-grammars/tree-sitter-bitbake/tree/a5d04fdb5a69a02b8fa8eb5525a60dfb5309b73b) |
+| tree-sitter-bitbake | [2026-11-29](https://github.com/tree-sitter-grammars/tree-sitter-bitbake/tree/ac614c6651938a5fdb7ef7b72a8d1399e253119a) |
 | tree-sitter-blade | [0.12.3](https://github.com/EmranMR/tree-sitter-blade/tree/v0.12.3) |
 | tree-sitter-blame | [0.0.1](https://github.com/github/codeql/tree/codeql-cli/v2.20.4/ql/buramu/tree-sitter-blame) |
 | tree-sitter-blom | [2025-04-22](https://github.com/xhyrom-utils/tree-sitter-blom/tree/bf6d000a34679a258beab24b464a6136cccf25c6) |
@@ -251,7 +251,7 @@ in {
 | tree-sitter-familymarkup | [1.14.0](https://github.com/redexp/tree-sitter-familymarkup/tree/v1.14.0) |
 | tree-sitter-fasm | [2024-11-21](https://github.com/wassup05/tree-sitter-fasm/tree/6b9e9de027273380d34ed705636c71481f0a2239) |
 | tree-sitter-fastbuild | [0.0.1](https://github.com/pinbraerts/tree-sitter-fastbuild/tree/v0.0.1) |
-| tree-sitter-faust | [1.2.0](https://github.com/khiner/tree-sitter-faust/tree/v1.2.0) |
+| tree-sitter-faust | [2.0.1](https://github.com/khiner/tree-sitter-faust/tree/v2.0.1) |
 | tree-sitter-fennel | [2026-10-06](https://github.com/alexmozaidze/tree-sitter-fennel/tree/8c0d338cdb95285eb5d59a70b513ddaae374786c) |
 | tree-sitter-fga | [2026-10-28](https://github.com/matoous/tree-sitter-fga/tree/b17d4593107baea124197bc8a034579c90e9ff12) |
 | tree-sitter-fidl | [2026-09-28](https://github.com/google/tree-sitter-fidl/tree/bd81f6429a1539b05f52a4344bc9f6ac11d73d1f) |
@@ -550,7 +550,7 @@ in {
 | tree-sitter-purescript | [0.3.0](https://github.com/postsolar/tree-sitter-purescript/tree/v0.3.0) |
 | tree-sitter-pyjsx | [2025-01-09](https://github.com/mplemay/tree-sitter-pyjsx/tree/82982da0bd66a984e37fe2b6e2d4da7a062a79d8) |
 | tree-sitter-pymanifest | [0.6.0](https://github.com/tree-sitter-grammars/tree-sitter-pymanifest/tree/v0.6.0) |
-| tree-sitter-pyrope | [2026-11-28](https://github.com/masc-ucsc/tree-sitter-pyrope/tree/eec336c80613dedadeae278fd4f36a7fdc223ec8) |
+| tree-sitter-pyrope | [2026-11-28](https://github.com/masc-ucsc/tree-sitter-pyrope/tree/d24e832a838c0e6b8d606771ea296ef22fd59884) |
 | tree-sitter-python | [0.25.0](https://github.com/tree-sitter/tree-sitter-python/tree/v0.25.0) |
 | tree-sitter-q | [0.2.12](https://github.com/Gchouchou/tree-sitter-q/tree/v0.2.12) |
 | tree-sitter-qbe | [2024-09-01](https://github.com/bitterbloom/tree-sitter-qbe/tree/20d1d194ee81c1a08d6681919d3cf09656c83b83) |
