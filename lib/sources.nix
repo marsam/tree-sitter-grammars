@@ -730,12 +730,12 @@
     };
   };
   "tree-sitter-c3" = {
-    version = "0.13.0";
+    version = "13.0.1";
     src = fetchFromGitHub {
       owner = "c3lang";
       repo = "tree-sitter-c3";
-      rev = "v0.13.0";
-      hash = "sha256-qQgAMK2BmE2w1MgzJvLqJq0C22yEGWEF3E9D+kl60xU=";
+      rev = "v13.0.1";
+      hash = "sha256-co4N9WsPwWBep0xcbqKC7KDCSP/xy9FZE+zze60t42Y=";
     };
   };
   "tree-sitter-cab" = {
@@ -847,12 +847,12 @@
     };
   };
   "tree-sitter-cfml" = {
-    version = "0.26.45";
+    version = "0.26.46";
     src = fetchFromGitHub {
       owner = "cfmleditor";
       repo = "tree-sitter-cfml";
-      rev = "v0.26.45";
-      hash = "sha256-ZuyV3kGtKErnp3N26VeaSyvqSANV6Ry+NH13MFBhAxY=";
+      rev = "v0.26.46";
+      hash = "sha256-HT2Ukq/7JfBnK/o9hg8yBOEz88XUGtFgSqFvrVjjqfk=";
     };
   };
   "tree-sitter-cgsql" = {
@@ -1198,12 +1198,12 @@
     };
   };
   "tree-sitter-datazinc" = {
-    version = "unstable-2026-11-23";
+    version = "unstable-2026-11-30";
     src = fetchFromGitHub {
       owner = "shackle-rs";
       repo = "shackle";
-      rev = "45328f6eeea3d649ef7eb49d67cef5989647fbdf";
-      hash = "sha256-0M0ipYEEayEx7Bq83H3cfJO/ilJY3FjHfa57PegwcOE=";
+      rev = "113d1989e2243803dc0a0c549f67afb034ccee55";
+      hash = "sha256-qY9OvM8X1LfLgzfwCgohhDa8DNsXRyGRss9bnTRCAlM=";
     };
   };
   "tree-sitter-dbml" = {
@@ -1676,12 +1676,12 @@
     };
   };
   "tree-sitter-fennel" = {
-    version = "unstable-2026-10-06";
+    version = "unstable-2026-11-30";
     src = fetchFromGitHub {
       owner = "alexmozaidze";
       repo = "tree-sitter-fennel";
-      rev = "8c0d338cdb95285eb5d59a70b513ddaae374786c";
-      hash = "sha256-c8PbRObVPxWbU/B1D6M3FARfL2h+jX3809FjqmunY7A=";
+      rev = "7221fb4f80dd74669e009c2094d6e03ab8c69836";
+      hash = "sha256-X7eolBziaVf0BOeD4lE5wIWTc+/trJ+RcjaFrWfHuJg=";
     };
   };
   "tree-sitter-fga" = {
@@ -2992,12 +2992,12 @@
     };
   };
   "tree-sitter-liquidsoap" = {
-    version = "1.2.4";
+    version = "1.2.5";
     src = fetchFromGitHub {
       owner = "savonet";
       repo = "tree-sitter-liquidsoap";
-      rev = "v1.2.4";
-      hash = "sha256-PnXIKRY8BNF3JLpij0DbJ2HgdjMFsEN+G86DvtjeMIM=";
+      rev = "v1.2.5";
+      hash = "sha256-eEKw0g8dx85hZFDsJJ2PxbRslgCCa3DQ7dXJTiy+/xM=";
     };
   };
   "tree-sitter-lispbm" = {
@@ -3334,12 +3334,12 @@
     };
   };
   "tree-sitter-morloc" = {
-    version = "unstable-2026-11-27";
+    version = "unstable-2026-11-30";
     src = fetchFromGitHub {
       owner = "morloc-project";
       repo = "tree-sitter-morloc";
-      rev = "eaa6cc3dd5a992e653e3ff21f4f9799a1459de7d";
-      hash = "sha256-ZLzxRGOIluJimBtjwWcqKW9FYV+qnEFv55Anf0yG2Mw=";
+      rev = "f728fdaf23ca8800e45b8cedfbb9f9fb8b5e8a85";
+      hash = "sha256-YmSM62yyUV3M1KdAf4hwtsUKX+5MEfDUMHhpP3RZQQM=";
     };
   };
   "tree-sitter-moshell" = {
