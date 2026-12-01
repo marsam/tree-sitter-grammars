@@ -1202,8 +1202,8 @@
     src = fetchFromGitHub {
       owner = "shackle-rs";
       repo = "shackle";
-      rev = "113d1989e2243803dc0a0c549f67afb034ccee55";
-      hash = "sha256-qY9OvM8X1LfLgzfwCgohhDa8DNsXRyGRss9bnTRCAlM=";
+      rev = "1f0bfaf1e03561b30137f0feac95f69e4f0344f0";
+      hash = "sha256-P/ukQmVR53kiQCAyYf+IQK0e3cDgTQFsfpryVcZXkC8=";
     };
   };
   "tree-sitter-dbml" = {
@@ -2929,12 +2929,12 @@
     };
   };
   "tree-sitter-lean" = {
-    version = "unstable-2026-11-24";
+    version = "unstable-2026-12-01";
     src = fetchFromGitHub {
       owner = "Julian";
       repo = "tree-sitter-lean";
-      rev = "f35fa9b1ad3edd22c2b07b61f569a6d9c8e07d6e";
-      hash = "sha256-jGf+Fb/etKZMISudpKG+a0AS+q8meX29Q6KlRIHZnQY=";
+      rev = "eb87b4b1387e7962652075f5d1506119a8dfdea4";
+      hash = "sha256-A0TfvO3C6X/9iqrONhIEFC2UFbDMKwlf4GQWNvHvdXs=";
     };
   };
   "tree-sitter-ledger" = {
