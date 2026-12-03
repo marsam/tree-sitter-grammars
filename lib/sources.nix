@@ -586,12 +586,12 @@
     };
   };
   "tree-sitter-bitbake" = {
-    version = "unstable-2026-11-29";
+    version = "unstable-2026-12-02";
     src = fetchFromGitHub {
       owner = "tree-sitter-grammars";
       repo = "tree-sitter-bitbake";
-      rev = "ac614c6651938a5fdb7ef7b72a8d1399e253119a";
-      hash = "sha256-jjsXvdzS7qkmG/cfdkmT68woVLs5Gec1JQogNFagMsk=";
+      rev = "9e1af186266318c15899a35cb4f44feb3e1215dc";
+      hash = "sha256-kfEkUFm/A9ZysAMC1dPq9FlEC52mur4sSdJdnIwTOLs=";
     };
   };
   "tree-sitter-blade" = {
@@ -847,12 +847,12 @@
     };
   };
   "tree-sitter-cfml" = {
-    version = "0.26.46";
+    version = "0.26.47";
     src = fetchFromGitHub {
       owner = "cfmleditor";
       repo = "tree-sitter-cfml";
-      rev = "v0.26.46";
-      hash = "sha256-HT2Ukq/7JfBnK/o9hg8yBOEz88XUGtFgSqFvrVjjqfk=";
+      rev = "v0.26.47";
+      hash = "sha256-ZMztoX5biYQ+jwqZ0iXk7rb2V62Rm/n9hJZHmivmG7I=";
     };
   };
   "tree-sitter-cgsql" = {
@@ -892,12 +892,12 @@
     };
   };
   "tree-sitter-clingo" = {
-    version = "1.0.6";
+    version = "1.0.7";
     src = fetchFromGitHub {
       owner = "potassco";
       repo = "tree-sitter-clingo";
-      rev = "v1.0.6";
-      hash = "sha256-Af5+rW923CDIhR8TiBfXthPUSRqDwlNqdbIRyyp/D0s=";
+      rev = "v1.0.7";
+      hash = "sha256-NDJ0T1xErrzMDkFw9fQN3GGtvhuKoc/5uiEdn/dztkI=";
     };
   };
   "tree-sitter-clojure" = {
@@ -1198,12 +1198,12 @@
     };
   };
   "tree-sitter-datazinc" = {
-    version = "unstable-2026-11-30";
+    version = "unstable-2026-12-02";
     src = fetchFromGitHub {
       owner = "shackle-rs";
       repo = "shackle";
-      rev = "1f0bfaf1e03561b30137f0feac95f69e4f0344f0";
-      hash = "sha256-P/ukQmVR53kiQCAyYf+IQK0e3cDgTQFsfpryVcZXkC8=";
+      rev = "bb8bbfbc4add154646ec9a433d4819e574b9699c";
+      hash = "sha256-rrVKHp6Yd8yrRyGHuB3nbFadxb0v6rzMTBTXIo4z7QI=";
     };
   };
   "tree-sitter-dbml" = {
@@ -2793,12 +2793,12 @@
     };
   };
   "tree-sitter-kcl" = {
-    version = "0.1.0";
+    version = "0.2.0";
     src = fetchFromGitHub {
       owner = "kcl-lang";
       repo = "tree-sitter-kcl";
-      rev = "v0.1.0";
-      hash = "sha256-pnG5E3X8Ji/ZYrhrxI/EWMJ+qs6g6MAeMpFdySOq5E0=";
+      rev = "v0.2.0";
+      hash = "sha256-t/l53/raeq1ebG9QU+CgUGdw+iX0FACNNaIh8iIffSk=";
     };
   };
   "tree-sitter-kconfig" = {
