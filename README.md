@@ -226,7 +226,7 @@ in {
 | tree-sitter-eiffel | [1.0.0](https://github.com/imustafin/tree-sitter-eiffel/tree/v1.0.0) |
 | tree-sitter-elisp | [1.7.2](https://github.com/Wilfred/tree-sitter-elisp/tree/1.7.2) |
 | tree-sitter-elixir | [0.3.5](https://github.com/elixir-lang/tree-sitter-elixir/tree/v0.3.5) |
-| tree-sitter-elle | [2026-12-03](https://github.com/acquitelol/tree-sitter-elle/tree/c482a857e8d1910f2c0b7958c61c6c16abb3a12e) |
+| tree-sitter-elle | [2026-12-05](https://github.com/acquitelol/tree-sitter-elle/tree/7637e7b7682a2f6d865982bbea945b705e91a3dd) |
 | tree-sitter-elm | [5.9.4](https://github.com/elm-tooling/tree-sitter-elm/tree/v5.9.4) |
 | tree-sitter-elsa | [1.1.0](https://github.com/glapa-grossklag/tree-sitter-elsa/tree/v1.1.0) |
 | tree-sitter-elvish | [2023-07-17](https://github.com/elves/tree-sitter-elvish/tree/5e7210d945425b77f82cbaebc5af4dd3e1ad40f5) |
@@ -484,11 +484,11 @@ in {
 | tree-sitter-nur | [2025-10-13](https://github.com/alkhizanah/tree-sitter-nur/tree/fed8074a0c9fc6d940adcd665e18fc0a63a46317) |
 | tree-sitter-objc | [3.0.2](https://github.com/tree-sitter-grammars/tree-sitter-objc/tree/v3.0.2) |
 | tree-sitter-objdump | [1.3.0](https://github.com/ColinKennedy/tree-sitter-objdump/tree/1.3.0) |
-| tree-sitter-objectscript | [2.0.0](https://github.com/intersystems/tree-sitter-objectscript/tree/v2.0.0/objectscript) |
-| tree-sitter-objectscript_core | [2.0.0](https://github.com/intersystems/tree-sitter-objectscript/tree/v2.0.0/core) |
-| tree-sitter-objectscript_expr | [2.0.0](https://github.com/intersystems/tree-sitter-objectscript/tree/v2.0.0/expr) |
-| tree-sitter-objectscript_routine | [2.0.0](https://github.com/intersystems/tree-sitter-objectscript/tree/v2.0.0/objectscript_routine) |
-| tree-sitter-objectscript_udl | [2.0.0](https://github.com/intersystems/tree-sitter-objectscript/tree/v2.0.0/udl) |
+| tree-sitter-objectscript | [2.0.3](https://github.com/intersystems/tree-sitter-objectscript/tree/v2.0.3/objectscript) |
+| tree-sitter-objectscript_core | [2.0.3](https://github.com/intersystems/tree-sitter-objectscript/tree/v2.0.3/core) |
+| tree-sitter-objectscript_expr | [2.0.3](https://github.com/intersystems/tree-sitter-objectscript/tree/v2.0.3/expr) |
+| tree-sitter-objectscript_routine | [2.0.3](https://github.com/intersystems/tree-sitter-objectscript/tree/v2.0.3/objectscript_routine) |
+| tree-sitter-objectscript_udl | [2.0.3](https://github.com/intersystems/tree-sitter-objectscript/tree/v2.0.3/udl) |
 | tree-sitter-ocaml | [0.26.0](https://github.com/tree-sitter/tree-sitter-ocaml/tree/v0.26.0/grammars/ocaml) |
 | tree-sitter-ocaml_interface | [0.26.0](https://github.com/tree-sitter/tree-sitter-ocaml/tree/v0.26.0/grammars/interface) |
 | tree-sitter-ocaml_type | [0.26.0](https://github.com/tree-sitter/tree-sitter-ocaml/tree/v0.26.0/grammars/type) |
@@ -535,8 +535,8 @@ in {
 | tree-sitter-preproc | [0.0.25](https://github.com/mozilla/rust-code-analysis/tree/v0.0.25/tree-sitter-preproc) |
 | tree-sitter-printf | [0.5.1](https://github.com/tree-sitter-grammars/tree-sitter-printf/tree/v0.5.1) |
 | tree-sitter-prisma | [1.6.0](https://github.com/victorhqc/tree-sitter-prisma/tree/v1.6.0) |
-| tree-sitter-problog | [3.0.2](https://codeberg.org/foxy/tree-sitter-prolog/src/3.0.2/grammars/problog) |
-| tree-sitter-prolog | [3.0.2](https://codeberg.org/foxy/tree-sitter-prolog/src/3.0.2/grammars/prolog) |
+| tree-sitter-problog | [3.0.3](https://codeberg.org/foxy/tree-sitter-prolog/src/3.0.3/grammars/problog) |
+| tree-sitter-prolog | [3.0.3](https://codeberg.org/foxy/tree-sitter-prolog/src/3.0.3/grammars/prolog) |
 | tree-sitter-promela | [2022-02-11](https://github.com/siraben/tree-sitter-promela/tree/91da8f141c3c4c695eb71018c8a7b2e7ea39c167) |
 | tree-sitter-promql | [0.1.0](https://github.com/MichaHoffmann/tree-sitter-promql/tree/77625d78eebc3ffc44d114a07b2f348dff3061b0) |
 | tree-sitter-properties | [0.3.0](https://github.com/tree-sitter-grammars/tree-sitter-properties/tree/v0.3.0) |

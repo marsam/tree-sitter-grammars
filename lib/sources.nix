@@ -1460,12 +1460,12 @@
     };
   };
   "tree-sitter-elle" = {
-    version = "unstable-2026-12-03";
+    version = "unstable-2026-12-05";
     src = fetchFromGitHub {
       owner = "acquitelol";
       repo = "tree-sitter-elle";
-      rev = "c482a857e8d1910f2c0b7958c61c6c16abb3a12e";
-      hash = "sha256-FKWuj8d5hvkfOV+CnGJ64djBcMeVB12Co7yMHxP/4lQ=";
+      rev = "7637e7b7682a2f6d865982bbea945b705e91a3dd";
+      hash = "sha256-V3Jb5YeX31VBj+vcdJ2JpyZsbl5IK0xAwmaMfC6RIic=";
     };
   };
   "tree-sitter-elm" = {
@@ -3622,12 +3622,12 @@
     };
   };
   "tree-sitter-objectscript" = {
-    version = "2.0.0";
+    version = "2.0.3";
     src = fetchFromGitHub {
       owner = "intersystems";
       repo = "tree-sitter-objectscript";
-      rev = "v2.0.0";
-      hash = "sha256-Ud7tCPGpO4FhskvJtzVstl0Q+LCZMRCF41MdD8AUKDI=";
+      rev = "v2.0.3";
+      hash = "sha256-QjG7wVgn3L1cBuMnEPTWqmUKmLsPiue6Y4q4znTmopA=";
     };
   };
   "tree-sitter-ocamllex" = {
@@ -3982,13 +3982,13 @@
     };
   };
   "tree-sitter-prolog" = {
-    version = "3.0.2";
+    version = "3.0.3";
     src = fetchFromGitea {
       domain = "codeberg.org";
       owner = "foxy";
       repo = "tree-sitter-prolog";
-      rev = "3.0.2";
-      hash = "sha256-f3Mbvxc4UpzJTHiy68Mee6X5ExMIMJBw2blJlyx0v/M=";
+      rev = "3.0.3";
+      hash = "sha256-DOJqYH7MmLH3txDcuvqk6MwFFbQnWvkox6wEsmy5GRo=";
     };
   };
   "tree-sitter-promela" = {
