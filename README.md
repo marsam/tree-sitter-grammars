@@ -116,7 +116,7 @@ in {
 | tree-sitter-bitbake | [2026-12-02](https://github.com/tree-sitter-grammars/tree-sitter-bitbake/tree/9e1af186266318c15899a35cb4f44feb3e1215dc) |
 | tree-sitter-blade | [0.12.3](https://github.com/EmranMR/tree-sitter-blade/tree/v0.12.3) |
 | tree-sitter-blame | [0.0.1](https://github.com/github/codeql/tree/codeql-cli/v2.20.4/ql/buramu/tree-sitter-blame) |
-| tree-sitter-blom | [2025-04-22](https://github.com/xhyrom-utils/tree-sitter-blom/tree/bf6d000a34679a258beab24b464a6136cccf25c6) |
+| tree-sitter-blom | [2026-12-05](https://github.com/xhyrom-utils/tree-sitter-blom/tree/3c64f7515d0d4af86fd6eb8f0ade6d07dfde07e9) |
 | tree-sitter-blueprint | [2025-07-08](https://gitlab.com/gabmus/tree-sitter-blueprint//tree/355ef84ef8a958ac822117b652cf4d49bac16c79) |
 | tree-sitter-bp | [0.8.0](https://github.com/ambroisie/tree-sitter-bp/tree/v0.8.0) |
 | tree-sitter-bpf_c | [0.2.3](https://github.com/d-e-s-o/tree-sitter-bpf-c/tree/v0.2.3) |
@@ -157,7 +157,7 @@ in {
 | tree-sitter-chatito | [0.5.0](https://github.com/tree-sitter-grammars/tree-sitter-chatito/tree/v0.5.0) |
 | tree-sitter-chuck | [2026-03-28](https://github.com/tymbalodeon/tree-sitter-chuck/tree/68fb7bdba480915d87177feaa5593a666c0bb602) |
 | tree-sitter-circom | [2026-11-26](https://github.com/Decurity/tree-sitter-circom/tree/2b08e767722ba5474f5ae1d10158f78956602e2a) |
-| tree-sitter-clingo | [1.0.7](https://github.com/potassco/tree-sitter-clingo/tree/v1.0.7) |
+| tree-sitter-clingo | [1.0.8](https://github.com/potassco/tree-sitter-clingo/tree/v1.0.8) |
 | tree-sitter-clojure | [0.0.13](https://github.com/sogaiu/tree-sitter-clojure/tree/v0.0.13) |
 | tree-sitter-cloudflare | [2024-09-09](https://github.com/nfowl/tree-sitter-cloudflare/tree/6cfec8711ca7b1a6e24a710d7987f6286d504caa) |
 | tree-sitter-clue | [2025-06-19](https://github.com/ClueLang/tree-sitter-clue/tree/25da59462e3cdf4df1c7b5d7935a3534ffe474c5) |
@@ -226,7 +226,7 @@ in {
 | tree-sitter-eiffel | [1.0.0](https://github.com/imustafin/tree-sitter-eiffel/tree/v1.0.0) |
 | tree-sitter-elisp | [1.7.2](https://github.com/Wilfred/tree-sitter-elisp/tree/1.7.2) |
 | tree-sitter-elixir | [0.3.5](https://github.com/elixir-lang/tree-sitter-elixir/tree/v0.3.5) |
-| tree-sitter-elle | [2026-12-05](https://github.com/acquitelol/tree-sitter-elle/tree/7637e7b7682a2f6d865982bbea945b705e91a3dd) |
+| tree-sitter-elle | [2026-12-05](https://github.com/acquitelol/tree-sitter-elle/tree/b6e31d14dcbd16a88932530e92a617533da2d1dc) |
 | tree-sitter-elm | [5.9.4](https://github.com/elm-tooling/tree-sitter-elm/tree/v5.9.4) |
 | tree-sitter-elsa | [1.1.0](https://github.com/glapa-grossklag/tree-sitter-elsa/tree/v1.1.0) |
 | tree-sitter-elvish | [2023-07-17](https://github.com/elves/tree-sitter-elvish/tree/5e7210d945425b77f82cbaebc5af4dd3e1ad40f5) |
@@ -568,7 +568,7 @@ in {
 | tree-sitter-rasi | [0.1.0](https://github.com/Fymyte/tree-sitter-rasi/tree/v0.1.0) |
 | tree-sitter-razor | [2026-07-28](https://github.com/tris203/tree-sitter-razor/tree/d4664e409caaea12f73c9525484e3cf88b1cf718) |
 | tree-sitter-rbs | [0.2.3](https://github.com/joker1007/tree-sitter-rbs/tree/v0.2.3) |
-| tree-sitter-rcl | [2025-12-17](https://codeberg.org/ruuda/tree-sitter-rcl/src/9e14baa313f79d1717cf81e8e35f051c7da77073) |
+| tree-sitter-rcl | [2026-12-06](https://codeberg.org/ruuda/tree-sitter-rcl/src/325ab83bbc7099e9696e07e65a7efaad4a46ecce) |
 | tree-sitter-rdoc | [2025-01-13](https://github.com/gemmaro/tree-sitter-rdoc/tree/0fc9ddd8bbfee45bc70d662bc9c144a83fbb3879) |
 | tree-sitter-re2c | [2024-09-25](https://github.com/tree-sitter-grammars/tree-sitter-re2c/tree/c18a3c2f4b6665e35b7e50d6048ea3cff770c572) |
 | tree-sitter-readline | [1.1.1](https://github.com/tree-sitter-grammars/tree-sitter-readline/tree/v1.1.1) |
