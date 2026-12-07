@@ -1198,12 +1198,12 @@
     };
   };
   "tree-sitter-datazinc" = {
-    version = "unstable-2026-12-03";
+    version = "unstable-2026-12-07";
     src = fetchFromGitHub {
       owner = "shackle-rs";
       repo = "shackle";
-      rev = "7bc820ba31095dcfad263ce5b8ce299d96f52d42";
-      hash = "sha256-LCni0GDW130C8jN511LfO6lAs7gM1UMDqHA8ldMzpoQ=";
+      rev = "44cf145af1454f4ddb22917fc8a17820f7e9450b";
+      hash = "sha256-3/iPsTrv5M09E8eCHz3yN54Mk96xPCcJyKzUT112i/A=";
     };
   };
   "tree-sitter-dbml" = {
@@ -1559,12 +1559,12 @@
     };
   };
   "tree-sitter-erlang" = {
-    version = "0.22.0";
+    version = "0.23.0";
     src = fetchFromGitHub {
       owner = "WhatsApp";
       repo = "tree-sitter-erlang";
-      rev = "0.22.0";
-      hash = "sha256-4Bm3+A8XXBmwHdBukkVuy2lJ8SrS1dVRENZjBwOCLJ8=";
+      rev = "0.23.0";
+      hash = "sha256-FWug6xsj3qKy4LuyJdGQPCWFJ8DR2jyZc5cO4xKxJK4=";
     };
   };
   "tree-sitter-esdl" = {
@@ -3298,12 +3298,12 @@
     };
   };
   "tree-sitter-mlir" = {
-    version = "unstable-2026-10-28";
+    version = "unstable-2026-12-07";
     src = fetchFromGitHub {
       owner = "artagnon";
       repo = "tree-sitter-mlir";
-      rev = "a07be11d7689880d6ad867c0dbe1d68e34ddc626";
-      hash = "sha256-9l7Sgl1rCgb4owWkJe9gdJyou/0PEX7xS0u8txhLZ3Y=";
+      rev = "da2b0a6e178536b3b6c2e3c8c6e49cc2f42435a6";
+      hash = "sha256-LEWrCQ4aLDiYxEzfLkWXymudZsA+Zn3OEQfmagYN7gw=";
     };
   };
   "tree-sitter-mojo" = {
@@ -5309,12 +5309,12 @@
     };
   };
   "tree-sitter-typespec" = {
-    version = "unstable-2026-01-01";
+    version = "unstable-2026-12-07";
     src = fetchFromGitHub {
       owner = "happenslol";
       repo = "tree-sitter-typespec";
-      rev = "395bef1e1eb4dd18365401642beb534e8a244056";
-      hash = "sha256-N+clb40CgGzjyvC9b/qMhbSUZ6VsLJzK7N1k5iq2seY=";
+      rev = "6775617c3b7b2fe1bdcd39a14ba7de6c94bb4348";
+      hash = "sha256-cB8zY86W3gal7pnobjieqs4InKAh9uWTHydoq+BFmRc=";
     };
   };
   "tree-sitter-typoscript" = {
