@@ -179,7 +179,7 @@ in {
 | tree-sitter-cpon | [1.0.0](https://github.com/tree-sitter-grammars/tree-sitter-cpon/tree/v1.0.0) |
 | tree-sitter-cpp | [0.23.4](https://github.com/tree-sitter/tree-sitter-cpp/tree/v0.23.4) |
 | tree-sitter-cql | [0.2.0](https://github.com/shotover/tree-sitter-cql/tree/v0.2.0) |
-| tree-sitter-crystal | [2025-10-12](https://github.com/crystal-lang-tools/tree-sitter-crystal/tree/50ca9e6fcfb16a2cbcad59203cfd8ad650e25c49) |
+| tree-sitter-crystal | [2026-12-07](https://github.com/crystal-lang-tools/tree-sitter-crystal/tree/ba72bf8fcab6ab4e7fdc4e169eee50a8ce549dfe) |
 | tree-sitter-csound | [1.6.6](https://github.com/PasqualeMainolfi/tree-sitter-csound/tree/v1.6.6) |
 | tree-sitter-css | [0.25.0](https://github.com/tree-sitter/tree-sitter-css/tree/v0.25.0) |
 | tree-sitter-css_in_js | [2025-03-16](https://github.com/orzechowskid/tree-sitter-css-in-js/tree/bcbacde99123f65978580dcf8f1aa51107e546c3) |
@@ -446,9 +446,9 @@ in {
 | tree-sitter-metal | [2025-05-20](https://github.com/save-buffer/tree-sitter-metal/tree/132410f7fca607991490ac254824a2679bd5b20c) |
 | tree-sitter-minizinc | [2026-12-07](https://github.com/shackle-rs/shackle/tree/44cf145af1454f4ddb22917fc8a17820f7e9450b/parsers/tree-sitter-minizinc) |
 | tree-sitter-mips | [0.3.1](https://github.com/omeyenburg/tree-sitter-mips/tree/v0.3.1) |
-| tree-sitter-mlir | [2026-12-07](https://github.com/artagnon/tree-sitter-mlir/tree/da2b0a6e178536b3b6c2e3c8c6e49cc2f42435a6) |
+| tree-sitter-mlir | [2026-12-08](https://github.com/artagnon/tree-sitter-mlir/tree/ca8611f5456b69f08b142b45391e71c1d33d6807) |
 | tree-sitter-mojo | [2026-11-18](https://github.com/lsh/tree-sitter-mojo/tree/25d997674f83f082a0e39e67396e8a72a5388115) |
-| tree-sitter-moonbit | [2026-11-18](https://github.com/moonbitlang/tree-sitter-moonbit/tree/dd8c9ebab659cf5cd039342704e42aca88b2b34a) |
+| tree-sitter-moonbit | [2026-12-08](https://github.com/moonbitlang/tree-sitter-moonbit/tree/dfd97c9a2556bea9b1a72b193f8c61fb447aba52) |
 | tree-sitter-mor | [2024-12-13](https://github.com/veqox/tree-sitter-mor/tree/4706337d617ed275c7b67fa94ecd4806ca8c74c3) |
 | tree-sitter-morloc | [2026-11-30](https://github.com/morloc-project/tree-sitter-morloc/tree/f728fdaf23ca8800e45b8cedfbb9f9fb8b5e8a85) |
 | tree-sitter-moshell | [2023-10-11](https://github.com/moshell-lang/tree-sitter-moshell/tree/e189485969e60dd2c79707a4f890424a57a6f3d7) |
@@ -585,7 +585,7 @@ in {
 | tree-sitter-rnoweb | [2024-03-14](https://github.com/bamonroe/tree-sitter-rnoweb/tree/1a74dc0ed731ad07db39f063e2c5a6fe528cae7f) |
 | tree-sitter-robot | [1.5.0](https://github.com/Hubro/tree-sitter-robot/tree/v1.5.0) |
 | tree-sitter-robots_txt | [1.0.1](https://github.com/opa-oz/tree-sitter-robots-txt/tree/v1.0.1) |
-| tree-sitter-roc | [2026-11-08](https://github.com/faldor20/tree-sitter-roc/tree/19cc6243c82b2f706810ea71fb8d89000b68b335) |
+| tree-sitter-roc | [2026-12-08](https://github.com/faldor20/tree-sitter-roc/tree/dbff3e8d78c7c2defd727188466fc91d4ee61ca8) |
 | tree-sitter-rocq | [2025-08-17](https://github.com/lamg/tree-sitter-rocq/tree/051e6cf9c2c37eadc447551097d6ea9a523e8afd) |
 | tree-sitter-ron | [0.2.0](https://github.com/tree-sitter-grammars/tree-sitter-ron/tree/v0.2.0) |
 | tree-sitter-rpmbash | [2026-11-13](https://gitlab.com/cryptomilk/tree-sitter-rpmspec//tree/ea82a3995d079055fa08133319a1f22aa68c5b4d/rpmbash) |

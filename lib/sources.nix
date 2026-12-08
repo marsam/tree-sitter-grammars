@@ -1072,12 +1072,12 @@
     };
   };
   "tree-sitter-crystal" = {
-    version = "unstable-2025-10-12";
+    version = "unstable-2026-12-07";
     src = fetchFromGitHub {
       owner = "crystal-lang-tools";
       repo = "tree-sitter-crystal";
-      rev = "50ca9e6fcfb16a2cbcad59203cfd8ad650e25c49";
-      hash = "sha256-xmQrplDxoJ8GhcTyCOuEGn4wwMM3/9M6tyM1dgRGARU=";
+      rev = "ba72bf8fcab6ab4e7fdc4e169eee50a8ce549dfe";
+      hash = "sha256-8Y+SEmuIn67YYwYGfTckIxRjZ+6CJGGGXSLf4ZXEaHc=";
     };
   };
   "tree-sitter-csound" = {
@@ -3298,12 +3298,12 @@
     };
   };
   "tree-sitter-mlir" = {
-    version = "unstable-2026-12-07";
+    version = "unstable-2026-12-08";
     src = fetchFromGitHub {
       owner = "artagnon";
       repo = "tree-sitter-mlir";
-      rev = "da2b0a6e178536b3b6c2e3c8c6e49cc2f42435a6";
-      hash = "sha256-LEWrCQ4aLDiYxEzfLkWXymudZsA+Zn3OEQfmagYN7gw=";
+      rev = "ca8611f5456b69f08b142b45391e71c1d33d6807";
+      hash = "sha256-y5BOUBVd0IMXUA9HQ1PFs2URJKr8cS4yIR4cSqXzkI4=";
     };
   };
   "tree-sitter-mojo" = {
@@ -3316,12 +3316,12 @@
     };
   };
   "tree-sitter-moonbit" = {
-    version = "unstable-2026-11-18";
+    version = "unstable-2026-12-08";
     src = fetchFromGitHub {
       owner = "moonbitlang";
       repo = "tree-sitter-moonbit";
-      rev = "dd8c9ebab659cf5cd039342704e42aca88b2b34a";
-      hash = "sha256-z912UtIX8619N3rVlX0xhCv3vB0M+xc+e+pgn9UUyGU=";
+      rev = "dfd97c9a2556bea9b1a72b193f8c61fb447aba52";
+      hash = "sha256-rCwg+RwUXzSjxKGnsT7Tp4UZLTCOa9nM7nG5KiN9/ms=";
     };
   };
   "tree-sitter-mor" = {
@@ -4380,12 +4380,12 @@
     };
   };
   "tree-sitter-roc" = {
-    version = "unstable-2026-11-08";
+    version = "unstable-2026-12-08";
     src = fetchFromGitHub {
       owner = "faldor20";
       repo = "tree-sitter-roc";
-      rev = "19cc6243c82b2f706810ea71fb8d89000b68b335";
-      hash = "sha256-pGvV/5l15vcRKn0oQ599qcgRIth2Fp9ulp6aEouQR+0=";
+      rev = "dbff3e8d78c7c2defd727188466fc91d4ee61ca8";
+      hash = "sha256-QKH2vCKsMoJ389sPXB6afrV+h6izqmYstRAFpzlWVR4=";
     };
   };
   "tree-sitter-rocq" = {
