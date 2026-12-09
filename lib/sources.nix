@@ -604,12 +604,12 @@
     };
   };
   "tree-sitter-blom" = {
-    version = "unstable-2026-12-05";
+    version = "unstable-2026-12-09";
     src = fetchFromGitHub {
       owner = "xhyrom-utils";
       repo = "tree-sitter-blom";
-      rev = "3c64f7515d0d4af86fd6eb8f0ade6d07dfde07e9";
-      hash = "sha256-2fYyrE2KK2tNX68OAq02/Cnf9GDhhFmJ3kfRVbagrzc=";
+      rev = "75137aad0bb818ef388c1370140e22553244f014";
+      hash = "sha256-FfuZdoUlF2ZAPOcKrXrF9J3KnBPG/hV/NqedT+PeB0Q=";
     };
   };
   "tree-sitter-blueprint" = {
@@ -892,12 +892,12 @@
     };
   };
   "tree-sitter-clingo" = {
-    version = "1.0.8";
+    version = "1.0.9";
     src = fetchFromGitHub {
       owner = "potassco";
       repo = "tree-sitter-clingo";
-      rev = "v1.0.8";
-      hash = "sha256-9Kh5kan558/SUKWIdUGGauTr1NTQPWcFzgmsxNB6dUQ=";
+      rev = "v1.0.9";
+      hash = "sha256-F4LdsXHexXFkyqabNyO/UY4Ni4Am+88LevawfB/SsYo=";
     };
   };
   "tree-sitter-clojure" = {
@@ -1081,12 +1081,12 @@
     };
   };
   "tree-sitter-csound" = {
-    version = "1.6.6";
+    version = "1.6.7";
     src = fetchFromGitHub {
       owner = "PasqualeMainolfi";
       repo = "tree-sitter-csound";
-      rev = "v1.6.6";
-      hash = "sha256-xclD50zTlaDIH7XxkvnVeniByOX+LHiOPagHMXSk+ek=";
+      rev = "v1.6.7";
+      hash = "sha256-LMBA+RaRzUL2SzRpxwkJTbnUPWUV9S7rnS/stduAgeA=";
     };
   };
   "tree-sitter-css_in_js" = {
@@ -3298,12 +3298,12 @@
     };
   };
   "tree-sitter-mlir" = {
-    version = "unstable-2026-12-08";
+    version = "unstable-2026-12-09";
     src = fetchFromGitHub {
       owner = "artagnon";
       repo = "tree-sitter-mlir";
-      rev = "ca8611f5456b69f08b142b45391e71c1d33d6807";
-      hash = "sha256-y5BOUBVd0IMXUA9HQ1PFs2URJKr8cS4yIR4cSqXzkI4=";
+      rev = "d671e9796286b4d398a082298457ffe7bc75c601";
+      hash = "sha256-t6vp0nSF0ps2WrQxNZJY+LvNCcLuICQNRhjFbvpD0es=";
     };
   };
   "tree-sitter-mojo" = {
@@ -3334,12 +3334,12 @@
     };
   };
   "tree-sitter-morloc" = {
-    version = "unstable-2026-11-30";
+    version = "unstable-2026-12-09";
     src = fetchFromGitHub {
       owner = "morloc-project";
       repo = "tree-sitter-morloc";
-      rev = "f728fdaf23ca8800e45b8cedfbb9f9fb8b5e8a85";
-      hash = "sha256-YmSM62yyUV3M1KdAf4hwtsUKX+5MEfDUMHhpP3RZQQM=";
+      rev = "790dfbfbb7cd4cfaa4bcdec305af37a3100d0c11";
+      hash = "sha256-lyX4Uu/x6ty3r8LlyogJamBjacsDlzsMpgD/o3KJdPA=";
     };
   };
   "tree-sitter-moshell" = {
