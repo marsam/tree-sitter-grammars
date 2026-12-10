@@ -766,12 +766,12 @@
     };
   };
   "tree-sitter-caddyfile" = {
-    version = "unstable-2026-12-03";
+    version = "unstable-2026-12-10";
     src = fetchFromGitHub {
       owner = "caddyserver";
       repo = "tree-sitter-caddyfile";
-      rev = "716ee2b59167c80fe5fe331e662e4ddb91b9f5f4";
-      hash = "sha256-HfpJXX58Exg0O2IsTkvKEmWi2Cg1isF38Rd1LKtnqB0=";
+      rev = "65ed35dd8a7938e4f5cf330e336b49f94cab4b2b";
+      hash = "sha256-ss4kTc1BIImbiPaagtxKcLU8KwoSlBLNj0mWIddxJJY=";
     };
   };
   "tree-sitter-cairo" = {
@@ -1081,12 +1081,12 @@
     };
   };
   "tree-sitter-csound" = {
-    version = "1.6.7";
+    version = "1.6.8";
     src = fetchFromGitHub {
       owner = "PasqualeMainolfi";
       repo = "tree-sitter-csound";
-      rev = "v1.6.7";
-      hash = "sha256-LMBA+RaRzUL2SzRpxwkJTbnUPWUV9S7rnS/stduAgeA=";
+      rev = "v1.6.8";
+      hash = "sha256-j2nKwW0ZYlhUBdkYDB3e3z92R9CxOgxw0Tt+s/3sHLQ=";
     };
   };
   "tree-sitter-css_in_js" = {
@@ -3667,12 +3667,12 @@
     };
   };
   "tree-sitter-ohm" = {
-    version = "unstable-2025-12-12";
+    version = "unstable-2026-12-10";
     src = fetchFromGitHub {
       owner = "novusnota";
       repo = "tree-sitter-ohm";
-      rev = "a1de3e748a185a335b446613aaeff1eb10e83cdf";
-      hash = "sha256-phH6FHdP9ycVXSzsON0/IyEuqkR65/8cNxJcTOBr3JE=";
+      rev = "9b24a72929be9b587d487f765bb44f5aa77cdbb2";
+      hash = "sha256-H0gyjfgCkN47YJN+44plWq3MqaROtC6XmVal1JUeThg=";
     };
   };
   "tree-sitter-onyx" = {
@@ -4587,12 +4587,12 @@
     };
   };
   "tree-sitter-skbdrc" = {
-    version = "unstable-2026-10-10";
+    version = "unstable-2026-12-10";
     src = fetchFromGitHub {
       owner = "starkwm";
       repo = "tree-sitter-skbdrc";
-      rev = "1f0f78f051a96a865936483eae916c4a93e73f33";
-      hash = "sha256-H3+n4ud2TfsrBU+7J7IcfJKcHW5wlSX/7XoIhHLgCJI=";
+      rev = "b313d79f89760ba0a2f32d6da37be19e7b15043b";
+      hash = "sha256-HpqtnSTEVako1nXk3FxFnEQC6780IGULDGycWgn181A=";
     };
   };
   "tree-sitter-slang" = {
@@ -4794,12 +4794,12 @@
     };
   };
   "tree-sitter-ssh_client_config" = {
-    version = "2026.12.4";
+    version = "2026.12.10";
     src = fetchFromGitHub {
       owner = "metio";
       repo = "tree-sitter-ssh-client-config";
-      rev = "2026.12.4";
-      hash = "sha256-ICWVvWpmYqgktG5Na3W8wtG823qf6sY67C3ncJXW4MM=";
+      rev = "2026.12.10";
+      hash = "sha256-8YDswwOAwueIrbPoHkKzFUNjS5BbsPZkR1fjFaSaEO4=";
     };
   };
   "tree-sitter-ssh_config" = {
