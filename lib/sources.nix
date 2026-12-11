@@ -1577,12 +1577,12 @@
     };
   };
   "tree-sitter-esl" = {
-    version = "unstable-2025-07-11";
+    version = "unstable-2026-12-10";
     src = fetchFromGitHub {
       owner = "NSSAC";
       repo = "tree-sitter-esl";
-      rev = "6efcfce7ed607db69c70181fd81c72b67e6bb4bb";
-      hash = "sha256-+vSORBQKWVFBqdQ5iv4N93uPewPemkBhVWJpRRFe4bU=";
+      rev = "70ab732851af94f1303ba3765f120d1f31d671b6";
+      hash = "sha256-SnxzIQiYsvnnGhQ1r5TitLIw2NI/jU6dgUObtwahUPQ=";
     };
   };
   "tree-sitter-eu4mod" = {
@@ -3298,21 +3298,21 @@
     };
   };
   "tree-sitter-mlir" = {
-    version = "unstable-2026-12-09";
+    version = "unstable-2026-12-11";
     src = fetchFromGitHub {
       owner = "artagnon";
       repo = "tree-sitter-mlir";
-      rev = "d671e9796286b4d398a082298457ffe7bc75c601";
-      hash = "sha256-t6vp0nSF0ps2WrQxNZJY+LvNCcLuICQNRhjFbvpD0es=";
+      rev = "e20d4161cf6bc4d5785226460b386c396b506161";
+      hash = "sha256-kFdntQzTzIN20dsncg7xt6UcFocSS9b8hb0NJO/q/6s=";
     };
   };
   "tree-sitter-mojo" = {
-    version = "unstable-2026-11-18";
+    version = "unstable-2026-12-10";
     src = fetchFromGitHub {
       owner = "lsh";
       repo = "tree-sitter-mojo";
-      rev = "25d997674f83f082a0e39e67396e8a72a5388115";
-      hash = "sha256-97O2A43/hEf2AR+p+LJP9TgTxsTJ18RJDFkHXN6UraQ=";
+      rev = "aae8c9cd4f5875ffbd3804fd4bf7dc7bcff55eaa";
+      hash = "sha256-tfxr5UFfyNHIA2FJeNvwb/yXMyDYGAuwzAiEFkwjURA=";
     };
   };
   "tree-sitter-moonbit" = {
@@ -3775,12 +3775,12 @@
     };
   };
   "tree-sitter-perl" = {
-    version = "2.1.2";
+    version = "2.1.3";
     src = fetchFromGitHub {
       owner = "tree-sitter-perl";
       repo = "tree-sitter-perl";
-      rev = "v2.1.2";
-      hash = "sha256-Ll923NtSul0fG0z80RmceL52fHVI9fG3YeOp9BPw9XI=";
+      rev = "v2.1.3";
+      hash = "sha256-9wVG5nVeQXxT1IBbtFLNpU/Bw8pwHQQ66pqIFKik1OU=";
     };
   };
   "tree-sitter-perm" = {
@@ -4407,12 +4407,12 @@
     };
   };
   "tree-sitter-rpmspec" = {
-    version = "unstable-2026-11-13";
+    version = "unstable-2026-12-10";
     src = fetchFromGitLab {
       owner = "cryptomilk";
       repo = "tree-sitter-rpmspec";
-      rev = "ea82a3995d079055fa08133319a1f22aa68c5b4d";
-      hash = "sha256-KAn0Oymd2mjBvWULkt43jYQhdm/SnmZcNGKX5QLVBhk=";
+      rev = "727228d327f394a093d198d7b38c75bfaeea2adf";
+      hash = "sha256-RWkNnASXGU+rs8AlLuaoxbT7GAXHJU3+7rImX+9KdQQ=";
     };
   };
   "tree-sitter-rshtml" = {
@@ -4591,8 +4591,8 @@
     src = fetchFromGitHub {
       owner = "starkwm";
       repo = "tree-sitter-skbdrc";
-      rev = "b313d79f89760ba0a2f32d6da37be19e7b15043b";
-      hash = "sha256-HpqtnSTEVako1nXk3FxFnEQC6780IGULDGycWgn181A=";
+      rev = "153cda71412189542abc2d2be5801c368561595f";
+      hash = "sha256-g7iM9csJgrlU3j3S2+db6rYH7jjLjAneXJwRBEqSnxs=";
     };
   };
   "tree-sitter-slang" = {
