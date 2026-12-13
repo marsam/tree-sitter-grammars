@@ -3334,12 +3334,12 @@
     };
   };
   "tree-sitter-morloc" = {
-    version = "unstable-2026-12-09";
+    version = "unstable-2026-12-13";
     src = fetchFromGitHub {
       owner = "morloc-project";
       repo = "tree-sitter-morloc";
-      rev = "790dfbfbb7cd4cfaa4bcdec305af37a3100d0c11";
-      hash = "sha256-lyX4Uu/x6ty3r8LlyogJamBjacsDlzsMpgD/o3KJdPA=";
+      rev = "8350641d52f4f1aab4c57be1df823957898dbb02";
+      hash = "sha256-mAunL8Pp7QWbU6ncoy6jFbkzx0pajbw7bcJ4t8eyVok=";
     };
   };
   "tree-sitter-moshell" = {
@@ -4407,12 +4407,12 @@
     };
   };
   "tree-sitter-rpmspec" = {
-    version = "unstable-2026-12-10";
+    version = "unstable-2026-12-12";
     src = fetchFromGitLab {
       owner = "cryptomilk";
       repo = "tree-sitter-rpmspec";
-      rev = "727228d327f394a093d198d7b38c75bfaeea2adf";
-      hash = "sha256-RWkNnASXGU+rs8AlLuaoxbT7GAXHJU3+7rImX+9KdQQ=";
+      rev = "577a33ae0841861cfa2afd2dac4ff4b2f86eb2d6";
+      hash = "sha256-fUUudZpm63qwVTozdUQuiFzVXl1cgqGfBESfmCvv9Dc=";
     };
   };
   "tree-sitter-rshtml" = {

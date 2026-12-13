@@ -450,7 +450,7 @@ in {
 | tree-sitter-mojo | [2026-12-10](https://github.com/lsh/tree-sitter-mojo/tree/aae8c9cd4f5875ffbd3804fd4bf7dc7bcff55eaa) |
 | tree-sitter-moonbit | [2026-12-08](https://github.com/moonbitlang/tree-sitter-moonbit/tree/dfd97c9a2556bea9b1a72b193f8c61fb447aba52) |
 | tree-sitter-mor | [2024-12-13](https://github.com/veqox/tree-sitter-mor/tree/4706337d617ed275c7b67fa94ecd4806ca8c74c3) |
-| tree-sitter-morloc | [2026-12-09](https://github.com/morloc-project/tree-sitter-morloc/tree/790dfbfbb7cd4cfaa4bcdec305af37a3100d0c11) |
+| tree-sitter-morloc | [2026-12-13](https://github.com/morloc-project/tree-sitter-morloc/tree/8350641d52f4f1aab4c57be1df823957898dbb02) |
 | tree-sitter-moshell | [2023-10-11](https://github.com/moshell-lang/tree-sitter-moshell/tree/e189485969e60dd2c79707a4f890424a57a6f3d7) |
 | tree-sitter-motoko | [2024-11-03](https://github.com/polychromatist/tree-sitter-motoko/tree/a172fd1ddc09b9c3806c0d6ecd71ee2f5160aebc) |
 | tree-sitter-move | [2025-07-11](https://github.com/MystenLabs/sui/tree/74e40c8e811a380eaf8d18690d0ec73af135d256/external-crates/move/tooling/tree-sitter) |
@@ -588,8 +588,8 @@ in {
 | tree-sitter-roc | [2026-12-08](https://github.com/faldor20/tree-sitter-roc/tree/dbff3e8d78c7c2defd727188466fc91d4ee61ca8) |
 | tree-sitter-rocq | [2025-08-17](https://github.com/lamg/tree-sitter-rocq/tree/051e6cf9c2c37eadc447551097d6ea9a523e8afd) |
 | tree-sitter-ron | [0.2.0](https://github.com/tree-sitter-grammars/tree-sitter-ron/tree/v0.2.0) |
-| tree-sitter-rpmbash | [2026-12-10](https://gitlab.com/cryptomilk/tree-sitter-rpmspec//tree/727228d327f394a093d198d7b38c75bfaeea2adf/rpmbash) |
-| tree-sitter-rpmspec | [2026-12-10](https://gitlab.com/cryptomilk/tree-sitter-rpmspec//tree/727228d327f394a093d198d7b38c75bfaeea2adf/rpmspec) |
+| tree-sitter-rpmbash | [2026-12-12](https://gitlab.com/cryptomilk/tree-sitter-rpmspec//tree/577a33ae0841861cfa2afd2dac4ff4b2f86eb2d6/rpmbash) |
+| tree-sitter-rpmspec | [2026-12-12](https://gitlab.com/cryptomilk/tree-sitter-rpmspec//tree/577a33ae0841861cfa2afd2dac4ff4b2f86eb2d6/rpmspec) |
 | tree-sitter-rshtml | [0.1.7](https://github.com/rshtml/tree-sitter-rshtml/tree/v0.1.7) |
 | tree-sitter-rslox | [0.1.1](https://github.com/boycgit/tree-sitter-rslox/tree/0.1.1) |
 | tree-sitter-rson | [2025-02-13](https://github.com/TheNeikos/tree-sitter-rson/tree/39929d6a84a931683df44fa2fa91c7f2cb0be069) |
