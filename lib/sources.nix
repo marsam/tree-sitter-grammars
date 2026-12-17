@@ -28,12 +28,12 @@
     };
   };
   "tree-sitter-c_sharp" = {
-    version = "0.24.0";
+    version = "0.25.0";
     src = fetchFromGitHub {
       owner = "tree-sitter";
       repo = "tree-sitter-c-sharp";
-      rev = "v0.24.0";
-      hash = "sha256-O1gIlpFNJOao/JsKgYkXxwkxLro0y5pPFIlEZhxfQyg=";
+      rev = "v0.25.0";
+      hash = "sha256-9uLuI5EwUSyMRPqpyGUkqSIS5OkNZLXYQ3+6v3W+5/s=";
     };
   };
   "tree-sitter-cpp" = {
@@ -2045,12 +2045,12 @@
     };
   };
   "tree-sitter-glimmer_typescript" = {
-    version = "0.3.0-tree-sitter-glimmer-typescript";
+    version = "0.3.1";
     src = fetchFromGitHub {
       owner = "ember-tooling";
       repo = "tree-sitter-glimmer-typescript";
-      rev = "v0.3.0-tree-sitter-glimmer-typescript";
-      hash = "sha256-lW0R/PMCeM5kuNJE9pyj/Gksi90jHyJ6/D49FTqMCSI=";
+      rev = "v0.3.1";
+      hash = "sha256-/Iy+nWYtiSXhwZBL1RD1eqYFyTvA0M4MxC3DCzDZVsw=";
     };
   };
   "tree-sitter-glsl" = {
@@ -4794,12 +4794,12 @@
     };
   };
   "tree-sitter-ssh_client_config" = {
-    version = "2026.12.10";
+    version = "2026.12.17";
     src = fetchFromGitHub {
       owner = "metio";
       repo = "tree-sitter-ssh-client-config";
-      rev = "2026.12.10";
-      hash = "sha256-8YDswwOAwueIrbPoHkKzFUNjS5BbsPZkR1fjFaSaEO4=";
+      rev = "2026.12.17";
+      hash = "sha256-Eku1cIaopsfnrh/t8rT1Kh8n3z+8qEZ/Czx+Kw9EHcI=";
     };
   };
   "tree-sitter-ssh_config" = {
@@ -5399,12 +5399,12 @@
     };
   };
   "tree-sitter-ursa" = {
-    version = "1.0.29";
+    version = "1.0.30";
     src = fetchFromGitHub {
       owner = "ursalang";
       repo = "tree-sitter-ursa";
-      rev = "v1.0.29";
-      hash = "sha256-7ml5Kw/+c5zFYcz/YudsJ/YZrPgTCrNZH/mHnNp1iV8=";
+      rev = "v1.0.30";
+      hash = "sha256-r60Qo8yD2GsbgnsiJRheud1fs+Q0aaKoAk/0VscNtlc=";
     };
   };
   "tree-sitter-usd" = {
