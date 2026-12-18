@@ -766,12 +766,12 @@
     };
   };
   "tree-sitter-caddyfile" = {
-    version = "unstable-2026-12-10";
+    version = "unstable-2026-12-17";
     src = fetchFromGitHub {
       owner = "caddyserver";
       repo = "tree-sitter-caddyfile";
-      rev = "65ed35dd8a7938e4f5cf330e336b49f94cab4b2b";
-      hash = "sha256-ss4kTc1BIImbiPaagtxKcLU8KwoSlBLNj0mWIddxJJY=";
+      rev = "2cf2bf529928e4b3dd1f43d80504cf5635eb6a41";
+      hash = "sha256-KZQA0bwXKzxt4XifpgI2B2ZayEpk5+/Hv1u+pBaEofA=";
     };
   };
   "tree-sitter-cairo" = {
@@ -3181,12 +3181,12 @@
     };
   };
   "tree-sitter-matlab" = {
-    version = "1.3.4";
+    version = "1.3.5";
     src = fetchFromGitHub {
       owner = "acristoffers";
       repo = "tree-sitter-matlab";
-      rev = "v1.3.4";
-      hash = "sha256-XY+ssw17LFZbwreI4pNRy7mr3quiYDagCClLJauUAQE=";
+      rev = "v1.3.5";
+      hash = "sha256-KPta8R4EejyjUS5xCdPlrm/rXx2Mv7Keu9W/FkdrnA4=";
     };
   };
   "tree-sitter-mcfuncx" = {
@@ -3298,12 +3298,12 @@
     };
   };
   "tree-sitter-mlir" = {
-    version = "unstable-2026-12-15";
+    version = "unstable-2026-12-18";
     src = fetchFromGitHub {
       owner = "artagnon";
       repo = "tree-sitter-mlir";
-      rev = "61036da44777da36e7124962fd78cf7f76b00fde";
-      hash = "sha256-CJrZDqLruGMgGh5tIYIGKZPFRl/gkWpbz1jJLXMBec4=";
+      rev = "02389dca5961b5b45101021ad81dc5b3bbbd4468";
+      hash = "sha256-Wc9KO6vJmel/A9Lroo2oCStAGIRrKL8bDPSo6cl/aj8=";
     };
   };
   "tree-sitter-mojo" = {
@@ -5399,12 +5399,12 @@
     };
   };
   "tree-sitter-ursa" = {
-    version = "1.0.30";
+    version = "1.0.31";
     src = fetchFromGitHub {
       owner = "ursalang";
       repo = "tree-sitter-ursa";
-      rev = "v1.0.30";
-      hash = "sha256-r60Qo8yD2GsbgnsiJRheud1fs+Q0aaKoAk/0VscNtlc=";
+      rev = "v1.0.31";
+      hash = "sha256-S9wTu7eAC77eovzfa6Y15UzZnJh/6ehvo1tgP+1lXnQ=";
     };
   };
   "tree-sitter-usd" = {
