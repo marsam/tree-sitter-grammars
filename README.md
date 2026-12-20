@@ -192,7 +192,7 @@ in {
 | tree-sitter-cypher | [0.0.1](https://github.com/simplificare-org/tree-sitter-cypher/tree/v0.0.1) |
 | tree-sitter-cython | [2026-05-07](https://github.com/b0o/tree-sitter-cython/tree/756a20c4d601b715f7b321eaad144f4cb14031bf) |
 | tree-sitter-d | [0.9.1](https://github.com/gdamore/tree-sitter-d/tree/v0.9.1) |
-| tree-sitter-d2 | [0.7.2](https://github.com/ravsii/tree-sitter-d2/tree/v0.7.2) |
+| tree-sitter-d2 | [0.11.0](https://github.com/ravsii/tree-sitter-d2/tree/v0.11.0) |
 | tree-sitter-darklang | [2025-02-05](https://github.com/darklang/dark/tree/e78bc97559fa4b47c30bf97ce6bff5dc2e779615/tree-sitter-darklang) |
 | tree-sitter-dart | [2026-10-18](https://github.com/UserNobody14/tree-sitter-dart/tree/0038280b774b65c1b89ba7fec50624d8baed9fe1) |
 | tree-sitter-datazinc | [2026-12-15](https://github.com/shackle-rs/shackle/tree/ba3c04520f624f9872e460b89e74d0ef6798af9e/parsers/tree-sitter-datazinc) |
@@ -552,7 +552,7 @@ in {
 | tree-sitter-pymanifest | [0.6.0](https://github.com/tree-sitter-grammars/tree-sitter-pymanifest/tree/v0.6.0) |
 | tree-sitter-pyrope | [2026-12-16](https://github.com/masc-ucsc/tree-sitter-pyrope/tree/09b9ca0986c9ba1bdcd9947214b1f2fefc203124) |
 | tree-sitter-python | [0.25.0](https://github.com/tree-sitter/tree-sitter-python/tree/v0.25.0) |
-| tree-sitter-q | [0.2.12](https://github.com/Gchouchou/tree-sitter-q/tree/v0.2.12) |
+| tree-sitter-q | [0.2.14](https://github.com/Gchouchou/tree-sitter-q/tree/v0.2.14) |
 | tree-sitter-qbe | [2024-09-01](https://github.com/bitterbloom/tree-sitter-qbe/tree/20d1d194ee81c1a08d6681919d3cf09656c83b83) |
 | tree-sitter-ql | [0.23.1](https://github.com/tree-sitter/tree-sitter-ql/tree/v0.23.1) |
 | tree-sitter-ql_dbscheme | [0.23.1](https://github.com/tree-sitter/tree-sitter-ql-dbscheme/tree/v0.23.1) |
@@ -711,7 +711,7 @@ in {
 | tree-sitter-unifieddiff | [2022-12-23](https://github.com/monaqa/tree-sitter-unifieddiff/tree/d4556131c279d73961943a2ebf878198ab7976a6) |
 | tree-sitter-unison | [2.1.3](https://github.com/kylegoetz/tree-sitter-unison/tree/2.1.3) |
 | tree-sitter-uri | [2025-11-10](https://github.com/atusy/tree-sitter-uri/tree/b6ec28ddfa29bef3265fc285866eeda32fe2c816) |
-| tree-sitter-ursa | [1.0.32](https://github.com/ursalang/tree-sitter-ursa/tree/v1.0.32) |
+| tree-sitter-ursa | [1.0.33](https://github.com/ursalang/tree-sitter-ursa/tree/v1.0.33) |
 | tree-sitter-usd | [0.8.1](https://github.com/ColinKennedy/tree-sitter-usd/tree/v0.8.1) |
 | tree-sitter-uxntal | [1.0.0](https://github.com/tree-sitter-grammars/tree-sitter-uxntal/tree/v1.0.0) |
 | tree-sitter-v | [0.0.6](https://github.com/vlang/v-analyzer/tree/0.0.6/tree_sitter_v) |
