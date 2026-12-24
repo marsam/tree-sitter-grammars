@@ -310,7 +310,7 @@ in {
 | tree-sitter-gowork | [2024-09-11](https://github.com/zed-industries/tree-sitter-go-work/tree/acb0617bf7f4fda02c6217676cc64acb89536dc7) |
 | tree-sitter-gpg | [0.2.1](https://github.com/tree-sitter-grammars/tree-sitter-gpg-config/tree/v0.2.1) |
 | tree-sitter-gpr | [2024-08-13](https://github.com/brownts/tree-sitter-gpr/tree/cea857d3c18d1385d1f5b66cd09ea1e44173945c) |
-| tree-sitter-gram | [0.7.1](https://github.com/gram-data/tree-sitter-gram/tree/v0.7.1) |
+| tree-sitter-gram | [0.8.0](https://github.com/gram-data/tree-sitter-gram/tree/v0.8.0) |
 | tree-sitter-graphql | [2021-05-10](https://github.com/bkegley/tree-sitter-graphql/tree/5e66e961eee421786bdda8495ed1db045e06b5fe) |
 | tree-sitter-gren | [2.0.0](https://github.com/gren-lang/tree-sitter-gren/tree/v2.0.0) |
 | tree-sitter-gritql | [2026-10-25](https://github.com/biomejs/tree-sitter-gritql/tree/ecaec54b30685c23e65013b2f116a1fb65284f2e) |
@@ -381,7 +381,7 @@ in {
 | tree-sitter-jsonc | [0.3.0](https://gitlab.com/WhyNotHugo/tree-sitter-jsonc//tree/v0.3.0) |
 | tree-sitter-jsonnet | [2024-08-15](https://github.com/sourcegraph/tree-sitter-jsonnet/tree/ddd075f1939aed8147b7aa67f042eda3fce22790) |
 | tree-sitter-juice | [2024-10-15](https://github.com/juicelang/tree-sitter-juice/tree/ae1a5b8b5c3c4875d1c11107ef96dc7e0c20c4b6) |
-| tree-sitter-julia | [2026-12-22](https://github.com/tree-sitter-grammars/tree-sitter-julia/tree/8471574fe9e6d6c0e5015c86a742ed3bfd6a44d6) |
+| tree-sitter-julia | [2026-12-24](https://github.com/tree-sitter-grammars/tree-sitter-julia/tree/6a23d82eed30a608be3092a3097f0cb9ea7c8ffb) |
 | tree-sitter-just | [0.2.0](https://github.com/casey/tree-sitter-just/tree/v0.2.0) |
 | tree-sitter-kamailio_cfg | [0.1.3](https://github.com/IbrahimShahzad/tree-sitter-kamailio-cfg/tree/v0.1.3) |
 | tree-sitter-kanata | [0.1.1](https://github.com/postsolar/tree-sitter-kanata/tree/v0.1.1) |
@@ -402,7 +402,7 @@ in {
 | tree-sitter-latex | [0.6.0](https://github.com/latex-lsp/tree-sitter-latex/tree/v0.6.0) |
 | tree-sitter-ld | [2024-04-12](https://github.com/mtoohey31/tree-sitter-ld/tree/0e9695ae0ede47b8744a8e2ad44d4d40c5d4e4c9) |
 | tree-sitter-ldif | [2023-05-27](https://github.com/kkmp-dk/tree-sitter-ldif/tree/0a917207f65ba3e3acfa9cda16142ee39c4c1aaa) |
-| tree-sitter-lean | [2026-12-01](https://github.com/Julian/tree-sitter-lean/tree/eb87b4b1387e7962652075f5d1506119a8dfdea4) |
+| tree-sitter-lean | [2026-12-23](https://github.com/Julian/tree-sitter-lean/tree/c7642ea8d749a4b03c836afeb339601426c9ab0b) |
 | tree-sitter-ledger | [2026-09-25](https://github.com/cbarrete/tree-sitter-ledger/tree/d5f3973cfe2d42f98819336ce6334ada75b7696f) |
 | tree-sitter-leo | [1.0.1](https://github.com/r001/tree-sitter-leo/tree/v1.0.1) |
 | tree-sitter-lfe | [2025-02-11](https://github.com/raw1z/tree-sitter-lfe/tree/46dd5accd6b655dcb05c6982251eb7ed3a0df7ba) |
@@ -448,7 +448,7 @@ in {
 | tree-sitter-mips | [0.3.1](https://github.com/omeyenburg/tree-sitter-mips/tree/v0.3.1) |
 | tree-sitter-mlir | [2026-12-19](https://github.com/artagnon/tree-sitter-mlir/tree/883387b78a17aa5c259753a4bcf78ad26ebe1fae) |
 | tree-sitter-mojo | [2026-12-10](https://github.com/lsh/tree-sitter-mojo/tree/aae8c9cd4f5875ffbd3804fd4bf7dc7bcff55eaa) |
-| tree-sitter-moonbit | [2026-12-21](https://github.com/moonbitlang/tree-sitter-moonbit/tree/98afc8aa436f1dba3eb7f8bcd8a77322a5af7d33) |
+| tree-sitter-moonbit | [2026-12-23](https://github.com/moonbitlang/tree-sitter-moonbit/tree/6cf40c415f7627c118c5f3735175d00aa2fb59aa) |
 | tree-sitter-mor | [2024-12-13](https://github.com/veqox/tree-sitter-mor/tree/4706337d617ed275c7b67fa94ecd4806ca8c74c3) |
 | tree-sitter-morloc | [2026-12-13](https://github.com/morloc-project/tree-sitter-morloc/tree/8350641d52f4f1aab4c57be1df823957898dbb02) |
 | tree-sitter-moshell | [2023-10-11](https://github.com/moshell-lang/tree-sitter-moshell/tree/e189485969e60dd2c79707a4f890424a57a6f3d7) |
@@ -484,11 +484,11 @@ in {
 | tree-sitter-nur | [2025-10-13](https://github.com/alkhizanah/tree-sitter-nur/tree/fed8074a0c9fc6d940adcd665e18fc0a63a46317) |
 | tree-sitter-objc | [3.0.2](https://github.com/tree-sitter-grammars/tree-sitter-objc/tree/v3.0.2) |
 | tree-sitter-objdump | [1.3.0](https://github.com/ColinKennedy/tree-sitter-objdump/tree/1.3.0) |
-| tree-sitter-objectscript | [2.1.1](https://github.com/intersystems/tree-sitter-objectscript/tree/v2.1.1/objectscript) |
-| tree-sitter-objectscript_core | [2.1.1](https://github.com/intersystems/tree-sitter-objectscript/tree/v2.1.1/core) |
-| tree-sitter-objectscript_expr | [2.1.1](https://github.com/intersystems/tree-sitter-objectscript/tree/v2.1.1/expr) |
-| tree-sitter-objectscript_routine | [2.1.1](https://github.com/intersystems/tree-sitter-objectscript/tree/v2.1.1/objectscript_routine) |
-| tree-sitter-objectscript_udl | [2.1.1](https://github.com/intersystems/tree-sitter-objectscript/tree/v2.1.1/udl) |
+| tree-sitter-objectscript | [2.1.2](https://github.com/intersystems/tree-sitter-objectscript/tree/v2.1.2/objectscript) |
+| tree-sitter-objectscript_core | [2.1.2](https://github.com/intersystems/tree-sitter-objectscript/tree/v2.1.2/core) |
+| tree-sitter-objectscript_expr | [2.1.2](https://github.com/intersystems/tree-sitter-objectscript/tree/v2.1.2/expr) |
+| tree-sitter-objectscript_routine | [2.1.2](https://github.com/intersystems/tree-sitter-objectscript/tree/v2.1.2/objectscript_routine) |
+| tree-sitter-objectscript_udl | [2.1.2](https://github.com/intersystems/tree-sitter-objectscript/tree/v2.1.2/udl) |
 | tree-sitter-ocaml | [0.26.0](https://github.com/tree-sitter/tree-sitter-ocaml/tree/v0.26.0/grammars/ocaml) |
 | tree-sitter-ocaml_interface | [0.26.0](https://github.com/tree-sitter/tree-sitter-ocaml/tree/v0.26.0/grammars/interface) |
 | tree-sitter-ocaml_type | [0.26.0](https://github.com/tree-sitter/tree-sitter-ocaml/tree/v0.26.0/grammars/type) |
@@ -513,8 +513,8 @@ in {
 | tree-sitter-perm | [0.0.1](https://github.com/theoriginalstove/tree-sitter-perm/tree/v0.0.1) |
 | tree-sitter-pest | [0.1.0](https://github.com/pest-parser/tree-sitter-pest/tree/v0.1.0) |
 | tree-sitter-pgn | [1.4.4](https://github.com/rolandwalker/tree-sitter-pgn/tree/v1.4.4) |
-| tree-sitter-php | [0.25.2](https://github.com/tree-sitter/tree-sitter-php/tree/v0.25.2/php) |
-| tree-sitter-php_only | [0.25.2](https://github.com/tree-sitter/tree-sitter-php/tree/v0.25.2/php_only) |
+| tree-sitter-php | [0.26.0](https://github.com/tree-sitter/tree-sitter-php/tree/v0.26.0/php) |
+| tree-sitter-php_only | [0.26.0](https://github.com/tree-sitter/tree-sitter-php/tree/v0.26.0/php_only) |
 | tree-sitter-phpdoc | [0.1.8](https://github.com/claytonrcarter/tree-sitter-phpdoc/tree/v0.1.8) |
 | tree-sitter-pic | [2025-12-14](https://github.com/smoeding/tree-sitter-pic/tree/c02aa6060c06147fec52a784a92b3f88f3610462) |
 | tree-sitter-piglet | [2025-07-26](https://github.com/piglet-lang/tree-sitter-piglet/tree/a373f4f388bf4c1e36f0a5568ea36cda64eb22e5) |
@@ -639,7 +639,7 @@ in {
 | tree-sitter-sql | [0.3.13](https://github.com/DerekStride/tree-sitter-sql/tree/v0.3.13) |
 | tree-sitter-sql_bigquery | [0.8.0](https://github.com/takegue/tree-sitter-sql-bigquery/tree/v0.8.0) |
 | tree-sitter-squirrel | [1.0.0](https://github.com/tree-sitter-grammars/tree-sitter-squirrel/tree/v1.0.0) |
-| tree-sitter-ssh_client_config | [2026.12.17](https://github.com/metio/tree-sitter-ssh-client-config/tree/2026.12.17) |
+| tree-sitter-ssh_client_config | [2026.12.24](https://github.com/metio/tree-sitter-ssh-client-config/tree/2026.12.24) |
 | tree-sitter-ssh_config | [0.5.0](https://github.com/tree-sitter-grammars/tree-sitter-ssh-config/tree/v0.5.0) |
 | tree-sitter-st | [2024-10-29](https://github.com/bortech/tree-sitter-st/tree/14f1f2b3880b1e4ed7bcbde0a2f1c60384806b46) |
 | tree-sitter-stan | [0.3.1](https://github.com/WardBrian/tree-sitter-stan/tree/v0.3.1/grammars/stan) |
@@ -711,7 +711,7 @@ in {
 | tree-sitter-unifieddiff | [2022-12-23](https://github.com/monaqa/tree-sitter-unifieddiff/tree/d4556131c279d73961943a2ebf878198ab7976a6) |
 | tree-sitter-unison | [2.1.3](https://github.com/kylegoetz/tree-sitter-unison/tree/2.1.3) |
 | tree-sitter-uri | [2025-11-10](https://github.com/atusy/tree-sitter-uri/tree/b6ec28ddfa29bef3265fc285866eeda32fe2c816) |
-| tree-sitter-ursa | [1.0.36](https://github.com/ursalang/tree-sitter-ursa/tree/v1.0.36) |
+| tree-sitter-ursa | [1.0.37](https://github.com/ursalang/tree-sitter-ursa/tree/v1.0.37) |
 | tree-sitter-usd | [0.8.1](https://github.com/ColinKennedy/tree-sitter-usd/tree/v0.8.1) |
 | tree-sitter-uxntal | [1.0.0](https://github.com/tree-sitter-grammars/tree-sitter-uxntal/tree/v1.0.0) |
 | tree-sitter-v | [0.0.6](https://github.com/vlang/v-analyzer/tree/0.0.6/tree_sitter_v) |
