@@ -28,12 +28,12 @@
     };
   };
   "tree-sitter-c_sharp" = {
-    version = "0.25.0";
+    version = "0.25.1";
     src = fetchFromGitHub {
       owner = "tree-sitter";
       repo = "tree-sitter-c-sharp";
-      rev = "v0.25.0";
-      hash = "sha256-9uLuI5EwUSyMRPqpyGUkqSIS5OkNZLXYQ3+6v3W+5/s=";
+      rev = "v0.25.1";
+      hash = "sha256-CANK7Ofumqc1EnY0LsSo2+zcXby5EaQG4QQysh8uG1c=";
     };
   };
   "tree-sitter-cpp" = {
@@ -3181,12 +3181,12 @@
     };
   };
   "tree-sitter-matlab" = {
-    version = "1.3.5";
+    version = "1.3.6";
     src = fetchFromGitHub {
       owner = "acristoffers";
       repo = "tree-sitter-matlab";
-      rev = "v1.3.5";
-      hash = "sha256-KPta8R4EejyjUS5xCdPlrm/rXx2Mv7Keu9W/FkdrnA4=";
+      rev = "v1.3.6";
+      hash = "sha256-wKIxsoxjanKDZY3kETznKUSL2dC9ckfNof5dnb8sRFQ=";
     };
   };
   "tree-sitter-mcfuncx" = {

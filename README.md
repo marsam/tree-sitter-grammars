@@ -132,7 +132,7 @@ in {
 | tree-sitter-bteq | [2024-11-10](https://github.com/aamayam/tree-sitter-bteq/tree/bf69388748984152f2aa6900ffc3e3140b96a1de) |
 | tree-sitter-c | [0.24.2](https://github.com/tree-sitter/tree-sitter-c/tree/v0.24.2) |
 | tree-sitter-c3 | [0.13.2](https://github.com/c3lang/tree-sitter-c3/tree/v0.13.2) |
-| tree-sitter-c_sharp | [0.25.0](https://github.com/tree-sitter/tree-sitter-c-sharp/tree/v0.25.0) |
+| tree-sitter-c_sharp | [0.25.1](https://github.com/tree-sitter/tree-sitter-c-sharp/tree/v0.25.1) |
 | tree-sitter-cab | [2025-02-01](https://github.com/cull-os/tree-sitter-cab/tree/3215931f6b2ee7ef91b303b2021d5bf9727f7ece) |
 | tree-sitter-cabal | [2024-03-01](https://github.com/thomasvergne/tree-sitter-cabal/tree/1762ded13e5351c0bc662a2273d523b80d314b4e) |
 | tree-sitter-caddy | [0.1.1](https://github.com/opa-oz/tree-sitter-caddy/tree/v0.1.1) |
@@ -432,7 +432,7 @@ in {
 | tree-sitter-marte | [0.0.1](https://github.com/MARTe-Community/tree-sitter-marte/tree/v0.0.1) |
 | tree-sitter-martian | [2024-11-16](https://github.com/LoganAMorrison/tree-sitter-martian/tree/a113d7785e0e32d52d6eb198d54806299d780c97) |
 | tree-sitter-mathprog | [1.0.0](https://github.com/smoeding/tree-sitter-mathprog/tree/v1.0.0) |
-| tree-sitter-matlab | [1.3.5](https://github.com/acristoffers/tree-sitter-matlab/tree/v1.3.5) |
+| tree-sitter-matlab | [1.3.6](https://github.com/acristoffers/tree-sitter-matlab/tree/v1.3.6) |
 | tree-sitter-mcfuncx | [2025-05-03](https://github.com/PFiS1737/tree-sitter-mcfuncx/tree/ebbf6d87ae8d70f4b691ccffc1ce8acb313ab831) |
 | tree-sitter-mdn | [0.1.8](https://github.com/mdn/tree-sitter-mdn/tree/v0.1.8) |
 | tree-sitter-mdx | [2025-12-26](https://github.com/srazzak/tree-sitter-mdx/tree/3aa29e8de1bf0213948a04fe953039b6ab73777b) |
