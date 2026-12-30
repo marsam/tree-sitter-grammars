@@ -2288,12 +2288,12 @@
     };
   };
   "tree-sitter-hcl" = {
-    version = "1.2.0";
+    version = "2.0.0";
     src = fetchFromGitHub {
       owner = "tree-sitter-grammars";
       repo = "tree-sitter-hcl";
-      rev = "v1.2.0";
-      hash = "sha256-Kq0KtkF6xtZcN2s8KzYGyguJH2iOTlA2WRytZ+KGTUE=";
+      rev = "v2.0.0";
+      hash = "sha256-MsV1A83ZlLYmTMTSu7gu3/K3qMuVBJHnagRvPLyu2PE=";
     };
   };
   "tree-sitter-heex" = {
@@ -2613,12 +2613,12 @@
     };
   };
   "tree-sitter-jai" = {
-    version = "unstable-2026-10-23";
+    version = "unstable-2026-12-29";
     src = fetchFromGitHub {
       owner = "constantitus";
       repo = "tree-sitter-jai";
-      rev = "3f8ee754d6531a1672d9e36cd54e81580fcec02c";
-      hash = "sha256-rs9m0gLF73sHDnG32kx+FiMZ1E6wi39IuXTYr/SBOJU=";
+      rev = "feeaeabab93bcab5de56b97dc6b4aaf647a52497";
+      hash = "sha256-wzEqAGvTxqjXJ4YHs2C/F3Tju/0mSldtb0dJ6zt2TcQ=";
     };
   };
   "tree-sitter-jakt" = {
@@ -2739,12 +2739,12 @@
     };
   };
   "tree-sitter-julia" = {
-    version = "unstable-2026-12-24";
+    version = "unstable-2026-12-30";
     src = fetchFromGitHub {
       owner = "tree-sitter-grammars";
       repo = "tree-sitter-julia";
-      rev = "6a23d82eed30a608be3092a3097f0cb9ea7c8ffb";
-      hash = "sha256-TiOKId3kJqE5UrF97Xv0V5fp4tqgxGotSSam4hgCoyo=";
+      rev = "8417f730c0604d6ddf6e7fb90fb76d1c54453a37";
+      hash = "sha256-rtRGreCH6bx7P6ND3c/T8G9c+M9ZAsC7e9ta8WoY0Vw=";
     };
   };
   "tree-sitter-just" = {
@@ -3658,12 +3658,12 @@
     };
   };
   "tree-sitter-odin" = {
-    version = "1.3.0";
+    version = "2.0.0";
     src = fetchFromGitHub {
       owner = "tree-sitter-grammars";
       repo = "tree-sitter-odin";
-      rev = "v1.3.0";
-      hash = "sha256-vlw5XaHTdsgO9H4y8z0u0faYzs+L3UZPhqhD/IJ6khY=";
+      rev = "v2.0.0";
+      hash = "sha256-j4NJyfgMLE5Mnb8zyF1T0x5/SoU94rjXtIVOayNNz5o=";
     };
   };
   "tree-sitter-ohm" = {
@@ -4380,11 +4380,11 @@
     };
   };
   "tree-sitter-roc" = {
-    version = "unstable-2026-12-29";
+    version = "0.1.0";
     src = fetchFromGitHub {
       owner = "faldor20";
       repo = "tree-sitter-roc";
-      rev = "49c5144fee5689d1794c009e219597a154c15c54";
+      rev = "0.1.0";
       hash = "sha256-5w1VsCdpZjK2k1xOsrUP7r8cVvTHITOb9kjHxb36tx8=";
     };
   };
@@ -5075,12 +5075,12 @@
     };
   };
   "tree-sitter-tcl" = {
-    version = "unstable-2026-12-28";
+    version = "unstable-2026-12-30";
     src = fetchFromGitHub {
       owner = "tree-sitter-grammars";
       repo = "tree-sitter-tcl";
-      rev = "180bdc9db551fe28403c378629776de4582f57f1";
-      hash = "sha256-+m2fNw22EdY+yrrY4gLhOJuupKQIovPdN3pa1snQorE=";
+      rev = "f63a8c2dcc79ace3bfaf5cf72a4d0f87773606e4";
+      hash = "sha256-iveovZ7V4RwdJxX9XjFk+LgevjAvJXk1BDVR2XTKEak=";
     };
   };
   "tree-sitter-teal" = {
@@ -5120,12 +5120,12 @@
     };
   };
   "tree-sitter-test" = {
-    version = "0.3.0";
+    version = "0.4.0";
     src = fetchFromGitHub {
       owner = "tree-sitter-grammars";
       repo = "tree-sitter-test";
-      rev = "v0.3.0";
-      hash = "sha256-76PCKjK7QGMO+Rp8mh/GxfQEI7ue7x92H50QISKswVg=";
+      rev = "v0.4.0";
+      hash = "sha256-QpiC/nZIp+Q2ekI0G7k7eJMj+FiY97KHiAwNTIkXPHA=";
     };
   };
   "tree-sitter-textproto" = {
@@ -5759,12 +5759,12 @@
     };
   };
   "tree-sitter-yaml" = {
-    version = "0.7.2";
+    version = "0.8.0";
     src = fetchFromGitHub {
       owner = "tree-sitter-grammars";
       repo = "tree-sitter-yaml";
-      rev = "v0.7.2";
-      hash = "sha256-BX6TOfAZLW+0h2TNsgsLC9K2lfirraCWlBN2vCKiXQ4=";
+      rev = "v0.8.0";
+      hash = "sha256-4/ZuAhn4YOHCGWfT3q8WIv4pAFUzoJqi1sErCkIPa40=";
     };
   };
   "tree-sitter-yang" = {
@@ -5849,12 +5849,12 @@
     };
   };
   "tree-sitter-zig" = {
-    version = "1.1.2";
+    version = "2.0.0";
     src = fetchFromGitHub {
       owner = "tree-sitter-grammars";
       repo = "tree-sitter-zig";
-      rev = "v1.1.2";
-      hash = "sha256-lDMmnmeGr2ti9W692ZqySWObzSUa9vY7f+oHZiE8N+U=";
+      rev = "v2.0.0";
+      hash = "sha256-NBHByY7v3ESDbaoeHI9w5yDW3w9ga63MulDlLs87zH8=";
     };
   };
   "tree-sitter-ziggy" = {
