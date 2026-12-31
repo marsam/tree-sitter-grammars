@@ -3622,12 +3622,12 @@
     };
   };
   "tree-sitter-objectscript" = {
-    version = "2.1.2";
+    version = "2.1.3";
     src = fetchFromGitHub {
       owner = "intersystems";
       repo = "tree-sitter-objectscript";
-      rev = "v2.1.2";
-      hash = "sha256-J1VlyJwzliBcnFOaBMJqU0+g9L0JoTlcFhJ/3JpMntM=";
+      rev = "v2.1.3";
+      hash = "sha256-xgwSQ+VHBm6vnCfrF4MelsvGl1BW9arH2J1LabRYYpI=";
     };
   };
   "tree-sitter-ocamllex" = {
@@ -4794,12 +4794,12 @@
     };
   };
   "tree-sitter-ssh_client_config" = {
-    version = "2026.12.24";
+    version = "2026.12.31";
     src = fetchFromGitHub {
       owner = "metio";
       repo = "tree-sitter-ssh-client-config";
-      rev = "2026.12.24";
-      hash = "sha256-dnzhFtNoPhw68u2YXP2FuDg5WvEHAK9IwCt2djDTteY=";
+      rev = "2026.12.31";
+      hash = "sha256-PY2nWDilaAuH/BTWW+1IP/1JCwzV0XVjir9ySi4LQJw=";
     };
   };
   "tree-sitter-ssh_config" = {
@@ -4956,12 +4956,12 @@
     };
   };
   "tree-sitter-swift" = {
-    version = "0.7.6-with-generated-files";
+    version = "0.7.8-with-generated-files";
     src = fetchFromGitHub {
       owner = "alex-pinkus";
       repo = "tree-sitter-swift";
-      rev = "0.7.6-with-generated-files";
-      hash = "sha256-heEHVi8VvKL3eZlUdKltpH/PogDCXh55evIJYUIMU6A=";
+      rev = "0.7.8-with-generated-files";
+      hash = "sha256-14Ro/BnbnkFQq1aKHIkQwQi1/QmexaH6iBLZwMT5RAE=";
     };
   };
   "tree-sitter-swifter" = {
@@ -5552,12 +5552,12 @@
     };
   };
   "tree-sitter-vue" = {
-    version = "unstable-2026-12-28";
+    version = "unstable-2026-12-31";
     src = fetchFromGitHub {
       owner = "tree-sitter-grammars";
       repo = "tree-sitter-vue";
-      rev = "8b28a02df3165b67723067d744b0c8987a6335ea";
-      hash = "sha256-G2rK+5j++eu1QDxPDzBvEMbvlLW1/Bxxr+IZh+UzAfE=";
+      rev = "35c8ebdd9a206da9030c7d275a6c4c69e5e3056d";
+      hash = "sha256-xC8659adq07IhtGmj4qMSnNZFhagx1jvHr48kW9Ef8c=";
     };
   };
   "tree-sitter-wasp" = {
