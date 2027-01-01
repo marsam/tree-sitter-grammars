@@ -28,12 +28,12 @@
     };
   };
   "tree-sitter-c_sharp" = {
-    version = "0.25.1";
+    version = "0.25.2";
     src = fetchFromGitHub {
       owner = "tree-sitter";
       repo = "tree-sitter-c-sharp";
-      rev = "v0.25.1";
-      hash = "sha256-CANK7Ofumqc1EnY0LsSo2+zcXby5EaQG4QQysh8uG1c=";
+      rev = "v0.25.2";
+      hash = "sha256-GlLMW2+cpNOn18O/gDqGaB2cqkGjE+DOqJ3qhlHHzOw=";
     };
   };
   "tree-sitter-cpp" = {
@@ -928,12 +928,12 @@
     };
   };
   "tree-sitter-cmake" = {
-    version = "0.7.7";
+    version = "0.7.8";
     src = fetchFromGitHub {
       owner = "uyha";
       repo = "tree-sitter-cmake";
-      rev = "v0.7.7";
-      hash = "sha256-tCkNNKsXf4LxEpuwrA9qeiHFOnIHwON1sgDBXynNMI0=";
+      rev = "v0.7.8";
+      hash = "sha256-iWHUuUiYjRUZ8T1C47Nsa4+KEYWl2j+Xnm2hSd1o+TU=";
     };
   };
   "tree-sitter-cobol" = {
@@ -2171,12 +2171,12 @@
     };
   };
   "tree-sitter-gram" = {
-    version = "0.8.0";
+    version = "0.9.0";
     src = fetchFromGitHub {
       owner = "gram-data";
       repo = "tree-sitter-gram";
-      rev = "v0.8.0";
-      hash = "sha256-WjblbVEYoeO1JGjZE5yy7W+nM10AHuVD5HWnkSoG/x4=";
+      rev = "v0.9.0";
+      hash = "sha256-LWwAGl1iMlcSN5vZfIQb3dnJ4K07jhIX8vL8dv+PzDE=";
     };
   };
   "tree-sitter-graphql" = {
@@ -3298,12 +3298,12 @@
     };
   };
   "tree-sitter-mlir" = {
-    version = "unstable-2026-12-29";
+    version = "unstable-2027-01-01";
     src = fetchFromGitHub {
       owner = "artagnon";
       repo = "tree-sitter-mlir";
-      rev = "1f9d500117b15d8ef0cc80991225f89daed96c29";
-      hash = "sha256-ArSqADb32V63U/6loiDjCGJR8m0YaO62ml7/JWXBt64=";
+      rev = "341ab8674a9d576a38e0bcd2e947e344ab8cf10e";
+      hash = "sha256-Ln+CAdIM4oHP1/Ja6eG7NgCk3aXsEtUpMn0SxKsFEXU=";
     };
   };
   "tree-sitter-mojo" = {
@@ -3739,12 +3739,12 @@
     };
   };
   "tree-sitter-pactum" = {
-    version = "unstable-2025-03-16";
+    version = "unstable-2026-12-31";
     src = fetchFromGitHub {
       owner = "protopact";
       repo = "tree-sitter-pactum";
-      rev = "39a61aa94f778f82c4b80e6957d1ff2e76c978d1";
-      hash = "sha256-z728PZ1D6Ev5OVJRdx6VftadYp/rwSgm5HPo3ZrQuM4=";
+      rev = "6e5925d488fdc6a2da7dd5cc98f30de46a58a91c";
+      hash = "sha256-stCkNzL4Chm5zQIVvabjG1//zvVaOqhskobKyYHJQEU=";
     };
   };
   "tree-sitter-pascal" = {
@@ -3946,12 +3946,12 @@
     };
   };
   "tree-sitter-poweron" = {
-    version = "2.1.1";
+    version = "2.1.2";
     src = fetchFromGitHub {
       owner = "phileagleson";
       repo = "tree-sitter-poweron";
-      rev = "v2.1.1";
-      hash = "sha256-QN+q/b0fDzRPAGZ14Yz6rwKYweMpjfWZD1Ne7NFJILs=";
+      rev = "v2.1.2";
+      hash = "sha256-rXV/HSUtX/2qSqB9E7MdvUHlBDp/EiQ47RMwA6Rqy9M=";
     };
   };
   "tree-sitter-powershell" = {
@@ -5399,12 +5399,12 @@
     };
   };
   "tree-sitter-ursa" = {
-    version = "1.0.41";
+    version = "1.0.43";
     src = fetchFromGitHub {
       owner = "ursalang";
       repo = "tree-sitter-ursa";
-      rev = "v1.0.41";
-      hash = "sha256-u2Xm0HfmhIz7gAukw2pzqtWkcAWN/KfOohgPIyxSGhA=";
+      rev = "v1.0.43";
+      hash = "sha256-mmkMm3Nf8bPa7f7dWTpnrpLt8dCJquQ4/I3B0DZwEFM=";
     };
   };
   "tree-sitter-usd" = {
@@ -5444,12 +5444,12 @@
     };
   };
   "tree-sitter-vcl" = {
-    version = "0.4.1";
+    version = "0.5.0";
     src = fetchFromGitHub {
       owner = "ntsk";
       repo = "tree-sitter-vcl";
-      rev = "v0.4.1";
-      hash = "sha256-KnEB2iLjw8wIXAsDPVg+w+YEI/UzlgSftPUMpS6hQEQ=";
+      rev = "v0.5.0";
+      hash = "sha256-cJ44SX7vtjDVG02Itghp6CpMuTwR8a/JlkTLxrFnk4c=";
     };
   };
   "tree-sitter-vento" = {
@@ -5498,21 +5498,21 @@
     };
   };
   "tree-sitter-vim" = {
-    version = "0.8.1";
+    version = "1.0.0";
     src = fetchFromGitHub {
       owner = "tree-sitter-grammars";
       repo = "tree-sitter-vim";
-      rev = "v0.8.1";
-      hash = "sha256-MnLBFuJCJbetcS07fG5fkCwHtf/EcNP+Syf0Gn0K39c=";
+      rev = "v1.0.0";
+      hash = "sha256-+QkRCedfIKb0O/lejU5TsXjkV64waMx3cD74zT7JdvM=";
     };
   };
   "tree-sitter-vimdoc" = {
-    version = "4.3.0";
+    version = "5.0.0";
     src = fetchFromGitHub {
       owner = "neovim";
       repo = "tree-sitter-vimdoc";
-      rev = "v4.3.0";
-      hash = "sha256-rRH3RhZGuBTW7S4pzvvGlDl2YPc426/ZEbLlhZWkvtw=";
+      rev = "v5.0.0";
+      hash = "sha256-S12/M1/2gzZsvg8EJmxsBq7SgToRel+OyTS25MevTmA=";
     };
   };
   "tree-sitter-virgil" = {
