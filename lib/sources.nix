@@ -1748,12 +1748,12 @@
     };
   };
   "tree-sitter-foam" = {
-    version = "0.4.4";
+    version = "0.5.1";
     src = fetchFromGitHub {
       owner = "FoamScience";
       repo = "tree-sitter-foam";
-      rev = "v0.4.4";
-      hash = "sha256-boH5WJNwJmZKN4JCcFvVdAU06ZRj6Zdsq3NibSWjAr8=";
+      rev = "v0.5.1";
+      hash = "sha256-VR17irpcR+f8+spplQ60GQs2gkEMMx4EiAR+UwOFB7g=";
     };
   };
   "tree-sitter-fodot" = {
@@ -3302,8 +3302,8 @@
     src = fetchFromGitHub {
       owner = "artagnon";
       repo = "tree-sitter-mlir";
-      rev = "341ab8674a9d576a38e0bcd2e947e344ab8cf10e";
-      hash = "sha256-Ln+CAdIM4oHP1/Ja6eG7NgCk3aXsEtUpMn0SxKsFEXU=";
+      rev = "f7890078a923a3693cfca3cc31bec11bf2672a09";
+      hash = "sha256-VD20U3Bx1SqcgxrCckGp9aYQ3LPfazzQbGbwCC7gIvY=";
     };
   };
   "tree-sitter-mojo" = {
@@ -4217,12 +4217,12 @@
     };
   };
   "tree-sitter-razor" = {
-    version = "unstable-2026-07-28";
+    version = "unstable-2027-01-01";
     src = fetchFromGitHub {
       owner = "tris203";
       repo = "tree-sitter-razor";
-      rev = "d4664e409caaea12f73c9525484e3cf88b1cf718";
-      hash = "sha256-gmW7eKUKe7B06qLvkEyterVI41vzC07UXvfd0s+S0P0=";
+      rev = "397be7c2f607a7c739f71a9caaa899c1bbc03a82";
+      hash = "sha256-7k5aJdTo5Rp4viXXNv50FS3b4snhV0tEyO8NPwLvEjM=";
     };
   };
   "tree-sitter-rbs" = {
@@ -5399,12 +5399,12 @@
     };
   };
   "tree-sitter-ursa" = {
-    version = "1.0.43";
+    version = "1.0.44";
     src = fetchFromGitHub {
       owner = "ursalang";
       repo = "tree-sitter-ursa";
-      rev = "v1.0.43";
-      hash = "sha256-mmkMm3Nf8bPa7f7dWTpnrpLt8dCJquQ4/I3B0DZwEFM=";
+      rev = "v1.0.44";
+      hash = "sha256-zxZwNxUsq7D+kTbJaQRo+wIgp4S6dD4AI4nMHq4LC6o=";
     };
   };
   "tree-sitter-usd" = {
@@ -5489,12 +5489,12 @@
     };
   };
   "tree-sitter-vhs" = {
-    version = "unstable-2025-03-26";
+    version = "unstable-2027-01-02";
     src = fetchFromGitHub {
       owner = "charmbracelet";
       repo = "tree-sitter-vhs";
-      rev = "0c6fae9d2cfc5b217bfd1fe84a7678f5917116db";
-      hash = "sha256-o7Q/3wwiCjxO6hBfj1Wxoz2y6+wxLH+oCLiapox7+Hk=";
+      rev = "758956ead44468745c675e0432005f05960c77ce";
+      hash = "sha256-pJm3Kh0TZHkCYLS399Q8AR+YccIXnvDWZJq3DsxPMUc=";
     };
   };
   "tree-sitter-vim" = {
